@@ -19,7 +19,7 @@
   <a href="https://www.linkedin.com/in/tejas-ambi04">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/tejasambi2212">
+  <a href="https://github.com/tejasambi">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
@@ -113,19 +113,19 @@ Linux Administration, Bash Scripting, Python Fundamentals, YAML.
 
 ### 1. Kubernetes Manifest Files
 
-[View Repository](https://github.com/tejasambi2212/Kubernetes_manifest_files)
+[View Repository](https://github.com/tejasambi/Kubernetes_manifest_files)
 
 Kubernetes manifest files and configurations organized by topic for learning and practicing Kubernetes workloads and resources.
 
 ### 2. Terraform Infrastructure Automation
 
-[View Repository](https://github.com/tejasambi2212/terraform_code)
+[View Repository](https://github.com/tejasambi/terraform_code)
 
 Terraform code and infrastructure automation configurations for AWS cloud resources.
 
 ### 3. AWS Restaurant Ordering System - ECS
 
-[View Repository](https://github.com/tejasambi2212/restaurant-ordering-system-ECS)
+[View Repository](https://github.com/tejasambi/restaurant-ordering-system-ECS)
 
 An application deployment project using AWS services, including ECS, ECR and EC2.
 
@@ -161,15 +161,15 @@ Areas of hands-on practice:
 
 View my certifications:
 
-[Certification Repository](https://github.com/tejasambi2212/Certifications)
+[Certification Repository](https://github.com/tejasambi/Certifications)
 
 ---
 
 ## GitHub Statistics
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=tejasambi2212&show_icons=true&theme=default&hide_border=true" alt="GitHub Statistics"/>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi2212&layout=compact&theme=default&hide_border=true" alt="Most Used Languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=tejasambi&show_icons=true&theme=default&hide_border=true" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi&layout=compact&theme=default&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 ---
@@ -180,7 +180,7 @@ View my certifications:
   <a href="https://www.linkedin.com/in/tejas-ambi04">
     <img src="https://img.shields.io/badge/LinkedIn-Tejas%20Ambi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:tejasambi2212@gmail.com">
+  <a href="mailto:tejasambi@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
