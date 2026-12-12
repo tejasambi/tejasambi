@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/tejas-ambi04">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" />
   </a>
-  <a href="https://github.com/tejasambi2212">
+  <a href="https://github.com/tejasambi">
     <img src="https://img.shields.io/badge/GitHub-Profile-black?style=flat-square&logo=github" />
   </a>
   <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
@@ -98,7 +98,7 @@ Linux Administration, Bash Scripting, YAML.
 
 ### 1. Kubernetes Infrastructure & Manifest Management
 
-Repository: [Kubernetes Manifest Files](https://github.com/tejasambi2212/Kubernetes_manifest_files)
+Repository: [Kubernetes Manifest Files](https://github.com/tejasambi/Kubernetes_manifest_files)
 
 - Kubernetes deployments, services and configuration management.
 - Helm-based application and operator deployments.
@@ -108,7 +108,7 @@ Repository: [Kubernetes Manifest Files](https://github.com/tejasambi2212/Kuberne
 
 ### 2. AWS Infrastructure Automation with Terraform
 
-Repository: [Terraform Code](https://github.com/tejasambi2212/terraform_code)
+Repository: [Terraform Code](https://github.com/tejasambi/terraform_code)
 
 - AWS infrastructure provisioning using Terraform.
 - Reusable modules for infrastructure components.
@@ -117,7 +117,7 @@ Repository: [Terraform Code](https://github.com/tejasambi2212/terraform_code)
 
 ### 3. AWS ECS Restaurant Ordering System
 
-Repository: [Restaurant Ordering System - ECS](https://github.com/tejasambi2212/restaurant-ordering-system-ECS)
+Repository: [Restaurant Ordering System - ECS](https://github.com/tejasambi/restaurant-ordering-system-ECS)
 
 - Application deployment on AWS.
 - Container image management using Amazon ECR.
@@ -156,15 +156,15 @@ Hands-on areas:
 
 View my certifications:
 
-[Certification Repository](https://github.com/tejasambi2212/Certifications)
+[Certification Repository](https://github.com/tejasambi/Certifications)
 
 ---
 
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tejasambi2212&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi2212&layout=compact&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tejasambi&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi&layout=compact&theme=default&hide_border=true" />
 </p>
 
 ---
@@ -175,7 +175,7 @@ View my certifications:
   <a href="https://www.linkedin.com/in/tejas-ambi04">
     <img src="https://img.shields.io/badge/LinkedIn-Tejas%20Ambi-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="mailto:tejasambi2212@gmail.com">
+  <a href="mailto:tejasambi@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
