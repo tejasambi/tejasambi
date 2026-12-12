@@ -1,21 +1,29 @@
 
+<!-- ============================================= -->
+<!-- TEJAS AMBI - AWS DEVOPS & DEVSECOPS PROFILE    -->
+<!-- ============================================= -->
+
+<p align="center">
+  <img src="./devops-profile-banner.gif" width="100%" alt="Tejas Ambi - AWS DevOps and DevSecOps Engineer"/>
+</p>
+
 <h1 align="center">Hi, I'm Tejas Ambi</h1>
 
 <h3 align="center">AWS Cloud | DevOps | DevSecOps Engineer</h3>
 
 <p align="center">
-  Building, automating, securing and monitoring cloud infrastructure.
+  Building | Automating | Securing | Deploying | Monitoring
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tejas-ambi04">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="https://github.com/tejasambi">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=flat-square&logo=github" />
+  <a href="https://github.com/tejasambi2212">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2F81F7?style=flat-square&logo=googlechrome" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-6C757D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
@@ -23,163 +31,160 @@
 
 ## About Me
 
-I am an AWS Cloud and DevOps Engineer passionate about building scalable, reliable and secure cloud infrastructure.
+I am an AWS Cloud and DevOps Engineer passionate about designing, automating and managing scalable cloud infrastructure.
 
-My focus is on automating infrastructure, managing containerized applications, implementing CI/CD pipelines, integrating security practices and building monitoring and logging solutions.
+My interests include cloud infrastructure automation, container orchestration, CI/CD implementation, DevSecOps practices, GitOps and infrastructure monitoring.
 
-I enjoy working on practical infrastructure challenges and implementing production-oriented DevOps and DevSecOps solutions.
+I enjoy solving real-world infrastructure challenges and implementing reliable, secure and production-oriented DevOps solutions.
 
 - Designing and managing AWS cloud infrastructure.
 - Automating infrastructure provisioning using Terraform.
-- Containerizing and orchestrating applications using Docker and Kubernetes.
-- Implementing CI/CD pipelines and GitOps workflows.
-- Integrating security scanning and vulnerability management into delivery pipelines.
-- Implementing monitoring, logging and observability solutions.
-- Exploring Platform Engineering and cloud-native technologies.
+- Managing containerized applications using Docker and Kubernetes.
+- Building CI/CD pipelines using GitHub Actions and Jenkins.
+- Implementing GitOps workflows using ArgoCD and Helm.
+- Integrating security scanning into CI/CD pipelines.
+- Implementing centralized logging, monitoring and observability.
 
 **Current Focus:** AWS | Kubernetes | Terraform | DevSecOps | GitOps | Platform Engineering
 
 ---
 
-## Technical Skills & Technologies
+## Technical Skills
 
-### Cloud Computing
+### Cloud Platform
+
 <p>
-  <img src="https://skillicons.dev/icons?i=aws" />
+  <img src="https://skillicons.dev/icons?i=aws" height="45" alt="AWS"/>
 </p>
 
 AWS EC2, VPC, IAM, ALB, NLB, Auto Scaling, S3, CloudFront, RDS, ECR, ECS, EKS, ACM.
 
 ### Containers & Orchestration
+
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm" height="45" alt="Docker Kubernetes Helm"/>
 </p>
 
-Docker, Kubernetes, Helm, Amazon EKS, Container Management.
+Docker, Kubernetes, Amazon EKS, Helm, Container Management.
 
 ### Infrastructure as Code
+
 <p>
-  <img src="https://skillicons.dev/icons?i=terraform" />
+  <img src="https://skillicons.dev/icons?i=terraform" height="45" alt="Terraform"/>
 </p>
 
-Terraform, Modules, Remote State, Infrastructure Automation.
+Terraform, Reusable Modules, Remote State, Infrastructure Automation.
 
 ### CI/CD & GitOps
+
 <p>
-  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab,argo" />
+  <img src="https://skillicons.dev/icons?i=githubactions,jenkins,gitlab,argo" height="45" alt="CI CD and GitOps"/>
 </p>
 
 GitHub Actions, Jenkins, GitLab CI/CD, ArgoCD, GitOps.
 
 ### DevSecOps & Security
+
 <p>
-  <img src="https://skillicons.dev/icons?i=github,git" />
+  <img src="https://skillicons.dev/icons?i=github,git" height="45" alt="Git and GitHub"/>
 </p>
 
-Trivy, SonarQube, OWASP, SCA, SBOM, Gitleaks, Container Image Scanning, Vulnerability Management.
+Trivy, SonarQube, OWASP, Software Composition Analysis (SCA), SBOM, Gitleaks, Container Image Scanning, Vulnerability Management.
 
 ### Monitoring, Logging & Observability
+
 <p>
-  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
+  <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" height="45" alt="Monitoring and Logging"/>
 </p>
 
 Prometheus, Grafana, ELK Stack, Elasticsearch, Filebeat, Kibana, Datadog, Loki, Grafana Alloy.
 
 ### Operating Systems & Scripting
+
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,python" height="45" alt="Linux Bash Python"/>
 </p>
 
-Linux Administration, Bash Scripting, YAML.
+Linux Administration, Bash Scripting, Python Fundamentals, YAML.
 
 ---
 
 ## Featured Projects
 
-### 1. Kubernetes Infrastructure & Manifest Management
+### 1. Kubernetes Manifest Files
 
-Repository: [Kubernetes Manifest Files](https://github.com/tejasambi/Kubernetes_manifest_files)
+[View Repository](https://github.com/tejasambi2212/Kubernetes_manifest_files)
 
-- Kubernetes deployments, services and configuration management.
-- Helm-based application and operator deployments.
-- Kubernetes monitoring and logging configurations.
-- GitOps deployment workflows using ArgoCD.
-- External Secrets Operator and workload identity integration.
+Kubernetes manifest files and configurations organized by topic for learning and practicing Kubernetes workloads and resources.
 
-### 2. AWS Infrastructure Automation with Terraform
+### 2. Terraform Infrastructure Automation
 
-Repository: [Terraform Code](https://github.com/tejasambi/terraform_code)
+[View Repository](https://github.com/tejasambi2212/terraform_code)
 
-- AWS infrastructure provisioning using Terraform.
-- Reusable modules for infrastructure components.
-- VPC, networking and compute infrastructure.
-- Terraform state management and infrastructure lifecycle.
+Terraform code and infrastructure automation configurations for AWS cloud resources.
 
-### 3. AWS ECS Restaurant Ordering System
+### 3. AWS Restaurant Ordering System - ECS
 
-Repository: [Restaurant Ordering System - ECS](https://github.com/tejasambi/restaurant-ordering-system-ECS)
+[View Repository](https://github.com/tejasambi2212/restaurant-ordering-system-ECS)
 
-- Application deployment on AWS.
-- Container image management using Amazon ECR.
-- Container orchestration using Amazon ECS.
-- AWS EC2-based infrastructure.
+An application deployment project using AWS services, including ECS, ECR and EC2.
 
-### 4. DevSecOps & CI/CD Automation
+### 4. DevSecOps & CI/CD
 
-Hands-on areas:
+Areas of hands-on practice:
 
 - CI/CD pipeline automation using GitHub Actions.
-- Static application security testing and code quality analysis.
-- Software Composition Analysis (SCA).
-- Container vulnerability scanning using Trivy.
+- Code quality and security analysis using SonarQube.
+- Dependency vulnerability scanning using SCA.
+- Container image scanning using Trivy.
 - Secret detection and SBOM generation.
 - Security integration into software delivery workflows.
 
 ### 5. Monitoring & Logging
 
-Hands-on areas:
+Areas of hands-on practice:
 
-- Prometheus and Grafana monitoring.
-- Kubernetes metrics and alerting.
-- ELK Stack for centralized logging.
-- Log collection and analysis using Filebeat and Kibana.
-- Datadog monitoring and observability.
-- Loki and Grafana Alloy for Kubernetes logging.
+- Kubernetes monitoring using Prometheus and Grafana.
+- Metrics collection and alerting.
+- Centralized logging using the ELK Stack.
+- Log collection using Filebeat.
+- Application and infrastructure monitoring using Datadog.
+- Kubernetes logging using Loki and Grafana Alloy.
 
 ---
 
 ## Certifications
 
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<p>
+  <img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Solutions Architect Associate"/>
 </p>
 
 View my certifications:
 
-[Certification Repository](https://github.com/tejasambi/Certifications)
+[Certification Repository](https://github.com/tejasambi2212/Certifications)
 
 ---
 
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tejasambi&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi&layout=compact&theme=default&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=tejasambi2212&show_icons=true&theme=default&hide_border=true" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi2212&layout=compact&theme=default&hide_border=true" alt="Most Used Languages"/>
 </p>
 
 ---
 
-## Connect With Me
+## Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tejas-ambi04">
-    <img src="https://img.shields.io/badge/LinkedIn-Tejas%20Ambi-0A66C2?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Tejas%20Ambi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  <a href="mailto:tejasambi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:tejasambi2212@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
-    <img src="https://img.shields.io/badge/Portfolio-Website-2F81F7?style=for-the-badge&logo=googlechrome" />
+    <img src="https://img.shields.io/badge/Portfolio-Website-6C757D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
