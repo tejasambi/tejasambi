@@ -4,7 +4,7 @@
 <!-- ============================================= -->
 
 <p align="center">
-  <img src="./devops-profile-banner.gif" width="100%" alt="Tejas Ambi - AWS DevOps and DevSecOps Engineer"/>
+  <img src="./devops-profile-banner-new.gif" width="100%" alt="Tejas Ambi - AWS DevOps and DevSecOps Engineer"/>
 </p>
 
 <h1 align="center">Hi, I'm Tejas Ambi</h1>
