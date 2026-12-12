@@ -1,44 +1,49 @@
 
-<!-- ============================================ -->
-<!-- TEJAS AMBI - GITHUB PROFILE README            -->
-<!-- ============================================ -->
-
 <h1 align="center">Hi, I'm Tejas Ambi</h1>
 
-<h3 align="center">
-  AWS Cloud | DevOps | DevSecOps Engineer
-</h3>
+<h3 align="center">AWS Cloud | DevOps | DevSecOps Engineer</h3>
 
 <p align="center">
-  Building, automating, securing and monitoring scalable cloud infrastructure.
+  Building, automating, securing and monitoring cloud infrastructure.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=AWS+Cloud+%26+DevOps+Engineer;Infrastructure+as+Code+%7C+Terraform;Kubernetes+%7C+Docker+%7C+ArgoCD;DevSecOps+%7C+CI%2FCD+Automation;Monitoring+%7C+Logging+%7C+Observability" alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/tejas-ambi04">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" />
+  </a>
+  <a href="https://github.com/tejasambi2212">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=flat-square&logo=github" />
+  </a>
+  <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-2F81F7?style=flat-square&logo=googlechrome" />
+  </a>
 </p>
 
 ---
 
 ## About Me
 
-I am a Cloud and DevOps Engineer with hands-on experience in cloud infrastructure, containerization, infrastructure automation, CI/CD pipelines, monitoring and security integration.
+I am an AWS Cloud and DevOps Engineer passionate about building scalable, reliable and secure cloud infrastructure.
 
-I enjoy designing and implementing production-oriented cloud infrastructure and automating deployment workflows using modern DevOps and DevSecOps tools.
+My focus is on automating infrastructure, managing containerized applications, implementing CI/CD pipelines, integrating security practices and building monitoring and logging solutions.
 
-- Working with AWS cloud infrastructure and services.
+I enjoy working on practical infrastructure challenges and implementing production-oriented DevOps and DevSecOps solutions.
+
+- Designing and managing AWS cloud infrastructure.
 - Automating infrastructure provisioning using Terraform.
-- Deploying and managing containerized applications using Docker and Kubernetes.
-- Implementing CI/CD and GitOps workflows.
-- Integrating security scanning and vulnerability management into CI/CD pipelines.
+- Containerizing and orchestrating applications using Docker and Kubernetes.
+- Implementing CI/CD pipelines and GitOps workflows.
+- Integrating security scanning and vulnerability management into delivery pipelines.
 - Implementing monitoring, logging and observability solutions.
+- Exploring Platform Engineering and cloud-native technologies.
 
-**Currently focusing on:** Advanced AWS, Kubernetes, Terraform, DevSecOps and Platform Engineering.
+**Current Focus:** AWS | Kubernetes | Terraform | DevSecOps | GitOps | Platform Engineering
 
 ---
 
-## Technical Skills
+## Technical Skills & Technologies
 
-### Cloud Platforms
+### Cloud Computing
 <p>
   <img src="https://skillicons.dev/icons?i=aws" />
 </p>
@@ -50,7 +55,7 @@ AWS EC2, VPC, IAM, ALB, NLB, Auto Scaling, S3, CloudFront, RDS, ECR, ECS, EKS, A
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,helm" />
 </p>
 
-Docker, Kubernetes, Helm, EKS, Container Management.
+Docker, Kubernetes, Helm, Amazon EKS, Container Management.
 
 ### Infrastructure as Code
 <p>
@@ -71,59 +76,85 @@ GitHub Actions, Jenkins, GitLab CI/CD, ArgoCD, GitOps.
   <img src="https://skillicons.dev/icons?i=github,git" />
 </p>
 
-Trivy, SonarQube, OWASP, Software Composition Analysis (SCA), SBOM, Gitleaks, Container Image Scanning.
+Trivy, SonarQube, OWASP, SCA, SBOM, Gitleaks, Container Image Scanning, Vulnerability Management.
 
-### Monitoring & Logging
+### Monitoring, Logging & Observability
 <p>
   <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch" />
 </p>
 
-Prometheus, Grafana, ELK Stack, Filebeat, Kibana, Datadog, Loki, Alloy.
+Prometheus, Grafana, ELK Stack, Elasticsearch, Filebeat, Kibana, Datadog, Loki, Grafana Alloy.
 
-### Scripting & Operating Systems
+### Operating Systems & Scripting
 <p>
-  <img src="https://skillicons.dev/icons?i=bash,linux,python" />
+  <img src="https://skillicons.dev/icons?i=linux,bash" />
 </p>
 
-Linux, Bash, Python fundamentals, YAML.
+Linux Administration, Bash Scripting, YAML.
 
 ---
 
 ## Featured Projects
 
-### 1. Kubernetes & EKS Infrastructure
-- Kubernetes deployment and service configurations.
-- Production-oriented Kubernetes manifests.
-- Helm-based application and operator deployments.
-- Monitoring, logging and GitOps configurations.
+### 1. Kubernetes Infrastructure & Manifest Management
 
 Repository: [Kubernetes Manifest Files](https://github.com/tejasambi2212/Kubernetes_manifest_files)
 
-### 2. Terraform Infrastructure Automation
-- Reusable Terraform configurations.
-- AWS infrastructure provisioning.
-- Terraform modules and infrastructure management.
+- Kubernetes deployments, services and configuration management.
+- Helm-based application and operator deployments.
+- Kubernetes monitoring and logging configurations.
+- GitOps deployment workflows using ArgoCD.
+- External Secrets Operator and workload identity integration.
+
+### 2. AWS Infrastructure Automation with Terraform
 
 Repository: [Terraform Code](https://github.com/tejasambi2212/terraform_code)
 
+- AWS infrastructure provisioning using Terraform.
+- Reusable modules for infrastructure components.
+- VPC, networking and compute infrastructure.
+- Terraform state management and infrastructure lifecycle.
+
 ### 3. AWS ECS Restaurant Ordering System
-- Containerized application deployment on AWS.
-- ECS, ECR and EC2 infrastructure.
-- Cloud-based application deployment.
 
 Repository: [Restaurant Ordering System - ECS](https://github.com/tejasambi2212/restaurant-ordering-system-ECS)
+
+- Application deployment on AWS.
+- Container image management using Amazon ECR.
+- Container orchestration using Amazon ECS.
+- AWS EC2-based infrastructure.
+
+### 4. DevSecOps & CI/CD Automation
+
+Hands-on areas:
+
+- CI/CD pipeline automation using GitHub Actions.
+- Static application security testing and code quality analysis.
+- Software Composition Analysis (SCA).
+- Container vulnerability scanning using Trivy.
+- Secret detection and SBOM generation.
+- Security integration into software delivery workflows.
+
+### 5. Monitoring & Logging
+
+Hands-on areas:
+
+- Prometheus and Grafana monitoring.
+- Kubernetes metrics and alerting.
+- ELK Stack for centralized logging.
+- Log collection and analysis using Filebeat and Kibana.
+- Datadog monitoring and observability.
+- Loki and Grafana Alloy for Kubernetes logging.
 
 ---
 
 ## Certifications
 
 <p align="left">
-  <a href="https://github.com/tejasambi2212/Certifications">
-    <img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  </a>
+  <img src="https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20--%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
 </p>
 
-View my certifications and credentials:
+View my certifications:
 
 [Certification Repository](https://github.com/tejasambi2212/Certifications)
 
@@ -132,36 +163,26 @@ View my certifications and credentials:
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tejasambi2212&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi2212&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tejasambi2212&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tejasambi2212&theme=tokyo-night&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tejasambi2212&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejasambi2212&layout=compact&theme=default&hide_border=true" />
 </p>
 
 ---
 
 ## Connect With Me
 
-<p align="left">
-  <a href="https://github.com/tejasambi2212">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/tejas-ambi04">
+    <img src="https://img.shields.io/badge/LinkedIn-Tejas%20Ambi-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
   <a href="mailto:tejasambi2212@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://tejasambi-devops-profile.s3.us-east-1.amazonaws.com/index.html">
+    <img src="https://img.shields.io/badge/Portfolio-Website-2F81F7?style=for-the-badge&logo=googlechrome" />
+  </a>
 </p>
 
----
-
 <p align="center">
-  <b>Learning continuously. Automating everything. Securing every deployment.</b>
+  <b>Automate. Secure. Deploy. Monitor. Improve.</b>
 </p>
